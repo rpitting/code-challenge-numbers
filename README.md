@@ -1,4 +1,6 @@
-# Numbers & Values: iOS Code Challenge
+# iOS Code Challenge: Numbers & Values
+
+<image src="screenshot.png" align="right" width="300" style="margin-left: 15px;" />
 
 This repository contains my approach to an iOS coding challenge for a job interview.
 
