@@ -17,8 +17,10 @@ final class ItemViewModel: Identifiable, Comparable {
     var id: Item.ID { item.id }
     var result: ComputationResult?
 
-    private var sortScore: Double {
-        Double(item.value.rawValue) + (Double(result ?? 0) / 100.0)
+    private var sortScore: Int {
+        // Primary sort: item.value.rawValue
+        // Secondary sort: result
+        item.value.rawValue * 1000 + (result ?? 0)
     }
 
     init(item: Item, result: ComputationResult? = nil) {
