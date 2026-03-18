@@ -1,0 +1,24 @@
+{
+  "configurations" : [
+    {
+      "id" : "DB8CC79F-E873-49E8-BEA5-83F05CC969E0",
+      "name" : "Configuration 1",
+      "options" : {
+
+      }
+    }
+  ],
+  "defaultOptions" : {
+    "testTimeoutsEnabled" : true
+  },
+  "testTargets" : [
+    {
+      "target" : {
+        "containerPath" : "container:codechallenge.xcodeproj",
+        "identifier" : "55C091D62EF2AE36002CBE6F",
+        "name" : "codechallengeTests"
+      }
+    }
+  ],
+  "version" : 1
+}
