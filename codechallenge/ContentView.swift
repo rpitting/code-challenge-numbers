@@ -11,7 +11,7 @@ import SwiftUI
 struct ContentView: View {
 
     @State var model: ContentViewModel
-    @State private var computationDelay: TimeInterval = 0
+    @State private var computationDelay = 0
 
     var body: some View {
         List {
